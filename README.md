@@ -4,7 +4,7 @@
 
 MediaSetter is a portable Windows app for organizing photos and videos in a local catalog. Find media by date, place, keyword or person. Edit metadata, tag photos on a map and process batches while keeping your existing folder structure.
 
-**[Download the Windows x64 beta](https://github.com/wpdev2026/MediaSetter/releases/download/v0.2.372-beta/MediaSetter-Portable-0.2.372-beta-x64.zip)** · [Release details](https://github.com/wpdev2026/MediaSetter/releases/tag/v0.2.372-beta) · [All releases](https://github.com/wpdev2026/MediaSetter/releases)
+**[Download the Windows x64 beta](https://github.com/wpdev2026/MediaSetter/releases/download/v0.2.372-beta/MediaSetter-Portable-0.2.376-beta-x64.zip)** · [Release details](https://github.com/wpdev2026/MediaSetter/releases/tag/v0.2.376-beta) · [All releases](https://github.com/wpdev2026/MediaSetter/releases)
 
 [English user guide (PDF)](./MediaSetter-User-Guide-EN-0.2.372-beta.pdf) · [Deutsches Handbuch (PDF)](./MediaSetter-Handbuch-DE-0.2.372-beta.pdf)
 
